@@ -1,0 +1,64 @@
+.login-form {
+    max-width: 22em;
+    margin: 5em auto;
+    padding: 2em 2.5em;
+    background: #ffffff;
+    border-radius: 1em;
+    box-shadow: 0 0.5em 2em rgba(0, 0, 0, 0.10), 0 0.1em 0.5em rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 1.5em;
+    color: #2d3a4b;
+    font-weight: 600;
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    padding: 0.8em 1em;
+    margin-bottom: 1em;
+    border: 0.1em solid #cfd8dc;
+    border-radius: 0.5em;
+    font-size: 1em;
+    background: #f7fafc;
+    transition: border 0.2s;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border: 0.1em solid #4f8cff;
+    outline: none;
+    background: #ffffff;
+}
+
+.login-form button[type="submit"] {
+    padding: 0.9em 0;
+    background: #31a4ed;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5em;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.5em;
+    box-shadow: 0 0.1em 0.5em rgba(76, 140, 255, 0.10);
+    transition: background 0.2s, transform 0.1s;
+}
+
+.login-form p {
+    margin-top: 1em;
+    text-align: center;
+    font-size: 1em;
+}
+
+.login-form p[style] {
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #e53935 !important;
+    font-weight: 500;
+    margin-top: 2.5em;
+}

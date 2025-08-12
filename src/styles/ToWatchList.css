@@ -1,0 +1,108 @@
+.towatchlist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12.5em, 1fr));
+    padding: 1em;
+}
+
+.sort-controls {
+    display: flex;
+    gap: 0.7em;
+    margin-right: 1em;
+}
+
+.sort-button {
+    background: #39b2ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5em;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 0.9em 1.2em;
+    cursor: pointer;
+    box-shadow: 0 0.1em 0.5em rgba(76, 140, 255, 0.10);
+    transition: background 0.2s;
+}
+
+.sort-button:hover {
+    text-shadow: 0 0 0.05em #fff, 0 0 0.5em #4f8cff;
+}
+
+.moviecard-extra-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.7em;
+    margin-top: 0.2em;
+}
+
+.priority-label {
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+    font-weight: 500;
+    color: #2d3a4b;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.priority-input {
+    flex: 1;
+    width: 100%;
+    padding: 0.3em 0.5em;
+    border-radius: 0.4em;
+    border: 1px solid #cfd8dc;
+    font-size: 1em;
+    background: #f7fafc;
+    transition: border 0.2s;
+    margin-left: 0.5em;
+}
+
+.moviecard-buttons-row {
+    display: flex;
+    flex-direction: row;
+    gap: 0.7em;
+    width: 100%;
+}
+
+.remove-button {
+    width: 100%;
+    background: #e53935;
+    color: #fff;
+    border: none;
+    border-radius: 0.5em;
+    padding: 0.5em 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    margin-top: 0;
+}
+
+.remove-button:hover {
+    background: #b71c1c;
+}
+
+.move-completed-button {
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 0.5em;
+    padding: 0.5em 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+    margin-top: 0;
+}
+
+.move-completed-button:hover {
+    background: #357a38;
+}
+
+.heading {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-left: 1em;
+    color: #2d3a4b;
+    font-size: 1.5em;
+    font-weight: 600;
+}

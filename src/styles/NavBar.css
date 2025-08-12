@@ -1,0 +1,65 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7em;
+    background: #31a4ed;
+    color: #ffffff;
+    border-radius: 1em;
+    box-shadow: 0 0.5em 2em rgba(0, 0, 0, 0.10), 0 0.1em 0.5em rgba(0, 0, 0, 0.08);
+    margin: 1.3em;
+    margin-bottom: 0.5em !important;
+}
+
+.navbar-links {
+    margin-left: 0.5em;
+    display: flex;
+    gap: 2em;
+}
+
+.navbar-link {
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.3em;
+    font-weight: 600;
+    transition: text-shadow 0.2s;
+}
+
+.navbar-link:hover {
+    text-shadow: 0 0 0.05em #ffffff, 0 0 0.5em #4f8cff;
+}
+
+.navbar-controls {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-search {
+    padding: 0.8em 1em;
+    margin-right: 0.5em;
+    border-radius: 5em;
+    border: 0.1em solid #ffffff;
+    font-size: 1em;
+    background: linear-gradient(90deg, #39b2ff 0%, #7ea7f2 100%);
+    transition: border 0.2s;
+}
+
+.navbar-search:hover::placeholder {
+    color: #ffffff;
+    transition: color 0.5s;
+}
+
+.navbar-search::placeholder {
+    color: #c2e1ff;
+    transition: color 0.2s;
+}
+
+.navbar-search:focus {
+    border-color: #ffffff;
+    color: #ffffff;
+    outline: none;
+}
+.navbar-search:focus::placeholder {
+    color: #ffffff;
+}

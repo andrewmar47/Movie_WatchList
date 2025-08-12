@@ -1,0 +1,62 @@
+.add-to-watchlist-button {
+    margin-top: 0.5em;
+    background: #31a4ed;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5em;
+    font-size: 0.98em;
+    font-weight: 600;
+    padding: 0.5em 1em;
+    cursor: pointer;
+    box-shadow: 0 0.1em 0.5em rgba(76, 140, 255, 0.10);
+}
+
+.add-to-watchlist-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.add-to-watchlist-button:hover:not(:disabled) {
+    background: #1976d2;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 1em;
+    background: #f7fafc;
+    border-top: 1px solid #e0e0e0;
+    justify-content: center;
+}
+footer button {
+    text-align: center;
+    background: #31a4ed;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5em;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 0.5em 1.2em;
+    margin: 0.3em 0.2em;
+    cursor: pointer;
+    box-shadow: 0 0.1em 0.5em rgba(76, 140, 255, 0.10);
+    transition: background 0.2s;
+}
+
+footer button:hover:not(:disabled) {
+    background: #1976d2;
+}
+
+footer button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.heading {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-left: 1em;
+    color: #2d3a4b;
+    font-size: 1.5em;
+    font-weight: 600;
+}

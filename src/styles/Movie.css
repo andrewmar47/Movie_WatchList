@@ -1,0 +1,88 @@
+.movie-container {
+    display: flex;
+    padding: 2em;
+    gap: 2em;
+    max-width: 62em;
+    margin: 2em auto;
+    background: #ffffff;
+    border-radius: 1em;
+    box-shadow: 0 0.5em 2em rgba(0, 0, 0, 0.10), 0 0.1em 0.5em rgba(0, 0, 0, 0.08);
+}
+
+.movie-poster-wrapper {
+    flex-shrink: 0;
+    width: 18.75em;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+}
+
+.movie-poster {
+    width: 100%;
+    height: auto;
+    border-radius: 0.7em;
+    background: #f7fafc;
+}
+
+.movie-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.movie-details h1 {
+    margin-top: 0;
+    margin-bottom: 0.3em;
+    color: #2d3a4b;
+    font-size: 2.2em;
+    font-weight: 700;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.movie-details h3 {
+    font-style: italic;
+    color: #455779;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-weight: 500;
+}
+
+.movie-details p {
+    margin: 0.5em 0;
+    color: #2d3a4b;
+    font-size: 1.08em;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.movie-details strong {
+    color: #3a9df2;
+    font-weight: 600;
+}
+
+.movie-details a {
+    color: #4f8cff;
+    text-decoration: underline;
+    word-break: break-all;
+    transition: color 0.2s;
+}
+
+.movie-details a:hover {
+    color: #1cb5e0;
+}
+
+.related-movies-heading {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-left: 1em;
+    color: #2d3a4b;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.related-movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12.5em, 1fr));
+    gap: 1em;
+    padding: 1em;
+}
